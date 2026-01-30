@@ -1,0 +1,17 @@
+﻿@model IEnumerable<Cuahangchay.Models.MonChay>
+
+<h2>Danh sách món chay</h2>
+
+<ul>
+    @if (Model != null)
+    {
+        @foreach (var item in Model) // Corrected 'Monchay' to 'Model'
+        {
+            <li>@item.TenMon - @item.Gia VND</li>
+        }
+    }
+    else
+    {
+        <li>Không có món chay nào.</li>
+    }
+</ul>

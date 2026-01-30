@@ -1,0 +1,906 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\test\\ChayRestaurant-main\\ChayRestaurant-main\\Cuahangchay\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{AF6E839D-B7D1-4B8A-837E-26A9D65B0AAD}|Cuahangchay\\Cuahangchay.csproj|d:\\test\\chayrestaurant-main\\chayrestaurant-main\\cuahangchay\\cuahangchay\\views\\shared\\_adminlayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AF6E839D-B7D1-4B8A-837E-26A9D65B0AAD}|Cuahangchay\\Cuahangchay.csproj|solutionrelative:cuahangchay\\views\\shared\\_adminlayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AF6E839D-B7D1-4B8A-837E-26A9D65B0AAD}|Cuahangchay\\Cuahangchay.csproj|d:\\test\\chayrestaurant-main\\chayrestaurant-main\\cuahangchay\\cuahangchay\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AF6E839D-B7D1-4B8A-837E-26A9D65B0AAD}|Cuahangchay\\Cuahangchay.csproj|solutionrelative:cuahangchay\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AF6E839D-B7D1-4B8A-837E-26A9D65B0AAD}|Cuahangchay\\Cuahangchay.csproj|d:\\test\\chayrestaurant-main\\chayrestaurant-main\\cuahangchay\\cuahangchay\\views\\home\\contact.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AF6E839D-B7D1-4B8A-837E-26A9D65B0AAD}|Cuahangchay\\Cuahangchay.csproj|solutionrelative:cuahangchay\\views\\home\\contact.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AF6E839D-B7D1-4B8A-837E-26A9D65B0AAD}|Cuahangchay\\Cuahangchay.csproj|d:\\test\\chayrestaurant-main\\chayrestaurant-main\\cuahangchay\\cuahangchay\\views\\home\\contact1.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AF6E839D-B7D1-4B8A-837E-26A9D65B0AAD}|Cuahangchay\\Cuahangchay.csproj|solutionrelative:cuahangchay\\views\\home\\contact1.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AF6E839D-B7D1-4B8A-837E-26A9D65B0AAD}|Cuahangchay\\Cuahangchay.csproj|d:\\test\\chayrestaurant-main\\chayrestaurant-main\\cuahangchay\\cuahangchay\\views\\home\\accessdenied.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AF6E839D-B7D1-4B8A-837E-26A9D65B0AAD}|Cuahangchay\\Cuahangchay.csproj|solutionrelative:cuahangchay\\views\\home\\accessdenied.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AF6E839D-B7D1-4B8A-837E-26A9D65B0AAD}|Cuahangchay\\Cuahangchay.csproj|d:\\test\\chayrestaurant-main\\chayrestaurant-main\\cuahangchay\\cuahangchay\\views\\home\\about1.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AF6E839D-B7D1-4B8A-837E-26A9D65B0AAD}|Cuahangchay\\Cuahangchay.csproj|solutionrelative:cuahangchay\\views\\home\\about1.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AF6E839D-B7D1-4B8A-837E-26A9D65B0AAD}|Cuahangchay\\Cuahangchay.csproj|d:\\test\\chayrestaurant-main\\chayrestaurant-main\\cuahangchay\\cuahangchay\\views\\home\\about.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AF6E839D-B7D1-4B8A-837E-26A9D65B0AAD}|Cuahangchay\\Cuahangchay.csproj|solutionrelative:cuahangchay\\views\\home\\about.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AF6E839D-B7D1-4B8A-837E-26A9D65B0AAD}|Cuahangchay\\Cuahangchay.csproj|d:\\test\\chayrestaurant-main\\chayrestaurant-main\\cuahangchay\\cuahangchay\\views\\shared\\_layoutold.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AF6E839D-B7D1-4B8A-837E-26A9D65B0AAD}|Cuahangchay\\Cuahangchay.csproj|solutionrelative:cuahangchay\\views\\shared\\_layoutold.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AF6E839D-B7D1-4B8A-837E-26A9D65B0AAD}|Cuahangchay\\Cuahangchay.csproj|d:\\test\\chayrestaurant-main\\chayrestaurant-main\\cuahangchay\\cuahangchay\\views\\shared\\_layoutlogin.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AF6E839D-B7D1-4B8A-837E-26A9D65B0AAD}|Cuahangchay\\Cuahangchay.csproj|solutionrelative:cuahangchay\\views\\shared\\_layoutlogin.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AF6E839D-B7D1-4B8A-837E-26A9D65B0AAD}|Cuahangchay\\Cuahangchay.csproj|d:\\test\\chayrestaurant-main\\chayrestaurant-main\\cuahangchay\\cuahangchay\\views\\shared\\_loginpartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AF6E839D-B7D1-4B8A-837E-26A9D65B0AAD}|Cuahangchay\\Cuahangchay.csproj|solutionrelative:cuahangchay\\views\\shared\\_loginpartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AF6E839D-B7D1-4B8A-837E-26A9D65B0AAD}|Cuahangchay\\Cuahangchay.csproj|d:\\test\\chayrestaurant-main\\chayrestaurant-main\\cuahangchay\\cuahangchay\\views\\shared\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AF6E839D-B7D1-4B8A-837E-26A9D65B0AAD}|Cuahangchay\\Cuahangchay.csproj|solutionrelative:cuahangchay\\views\\shared\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AF6E839D-B7D1-4B8A-837E-26A9D65B0AAD}|Cuahangchay\\Cuahangchay.csproj|d:\\test\\chayrestaurant-main\\chayrestaurant-main\\cuahangchay\\cuahangchay\\views\\shared\\layoutnew.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AF6E839D-B7D1-4B8A-837E-26A9D65B0AAD}|Cuahangchay\\Cuahangchay.csproj|solutionrelative:cuahangchay\\views\\shared\\layoutnew.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AF6E839D-B7D1-4B8A-837E-26A9D65B0AAD}|Cuahangchay\\Cuahangchay.csproj|d:\\test\\chayrestaurant-main\\chayrestaurant-main\\cuahangchay\\cuahangchay\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AF6E839D-B7D1-4B8A-837E-26A9D65B0AAD}|Cuahangchay\\Cuahangchay.csproj|solutionrelative:cuahangchay\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AF6E839D-B7D1-4B8A-837E-26A9D65B0AAD}|Cuahangchay\\Cuahangchay.csproj|d:\\test\\chayrestaurant-main\\chayrestaurant-main\\cuahangchay\\cuahangchay\\views\\taikhoan\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AF6E839D-B7D1-4B8A-837E-26A9D65B0AAD}|Cuahangchay\\Cuahangchay.csproj|solutionrelative:cuahangchay\\views\\taikhoan\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AF6E839D-B7D1-4B8A-837E-26A9D65B0AAD}|Cuahangchay\\Cuahangchay.csproj|d:\\test\\chayrestaurant-main\\chayrestaurant-main\\cuahangchay\\cuahangchay\\views\\home\\updatekhachhang.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AF6E839D-B7D1-4B8A-837E-26A9D65B0AAD}|Cuahangchay\\Cuahangchay.csproj|solutionrelative:cuahangchay\\views\\home\\updatekhachhang.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AF6E839D-B7D1-4B8A-837E-26A9D65B0AAD}|Cuahangchay\\Cuahangchay.csproj|d:\\test\\chayrestaurant-main\\chayrestaurant-main\\cuahangchay\\cuahangchay\\views\\home\\removefromcart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AF6E839D-B7D1-4B8A-837E-26A9D65B0AAD}|Cuahangchay\\Cuahangchay.csproj|solutionrelative:cuahangchay\\views\\home\\removefromcart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AF6E839D-B7D1-4B8A-837E-26A9D65B0AAD}|Cuahangchay\\Cuahangchay.csproj|d:\\test\\chayrestaurant-main\\chayrestaurant-main\\cuahangchay\\cuahangchay\\views\\home\\quanlytaikhoan.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AF6E839D-B7D1-4B8A-837E-26A9D65B0AAD}|Cuahangchay\\Cuahangchay.csproj|solutionrelative:cuahangchay\\views\\home\\quanlytaikhoan.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AF6E839D-B7D1-4B8A-837E-26A9D65B0AAD}|Cuahangchay\\Cuahangchay.csproj|d:\\test\\chayrestaurant-main\\chayrestaurant-main\\cuahangchay\\cuahangchay\\views\\home\\quanlynhanvien.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AF6E839D-B7D1-4B8A-837E-26A9D65B0AAD}|Cuahangchay\\Cuahangchay.csproj|solutionrelative:cuahangchay\\views\\home\\quanlynhanvien.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AF6E839D-B7D1-4B8A-837E-26A9D65B0AAD}|Cuahangchay\\Cuahangchay.csproj|d:\\test\\chayrestaurant-main\\chayrestaurant-main\\cuahangchay\\cuahangchay\\views\\home\\quanlymonchay.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AF6E839D-B7D1-4B8A-837E-26A9D65B0AAD}|Cuahangchay\\Cuahangchay.csproj|solutionrelative:cuahangchay\\views\\home\\quanlymonchay.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AF6E839D-B7D1-4B8A-837E-26A9D65B0AAD}|Cuahangchay\\Cuahangchay.csproj|d:\\test\\chayrestaurant-main\\chayrestaurant-main\\cuahangchay\\cuahangchay\\views\\home\\quanlykhachhang.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AF6E839D-B7D1-4B8A-837E-26A9D65B0AAD}|Cuahangchay\\Cuahangchay.csproj|solutionrelative:cuahangchay\\views\\home\\quanlykhachhang.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AF6E839D-B7D1-4B8A-837E-26A9D65B0AAD}|Cuahangchay\\Cuahangchay.csproj|d:\\test\\chayrestaurant-main\\chayrestaurant-main\\cuahangchay\\cuahangchay\\views\\home\\menu.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AF6E839D-B7D1-4B8A-837E-26A9D65B0AAD}|Cuahangchay\\Cuahangchay.csproj|solutionrelative:cuahangchay\\views\\home\\menu.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AF6E839D-B7D1-4B8A-837E-26A9D65B0AAD}|Cuahangchay\\Cuahangchay.csproj|d:\\test\\chayrestaurant-main\\chayrestaurant-main\\cuahangchay\\cuahangchay\\views\\home\\monchay.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AF6E839D-B7D1-4B8A-837E-26A9D65B0AAD}|Cuahangchay\\Cuahangchay.csproj|solutionrelative:cuahangchay\\views\\home\\monchay.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AF6E839D-B7D1-4B8A-837E-26A9D65B0AAD}|Cuahangchay\\Cuahangchay.csproj|d:\\test\\chayrestaurant-main\\chayrestaurant-main\\cuahangchay\\cuahangchay\\views\\home\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AF6E839D-B7D1-4B8A-837E-26A9D65B0AAD}|Cuahangchay\\Cuahangchay.csproj|solutionrelative:cuahangchay\\views\\home\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AF6E839D-B7D1-4B8A-837E-26A9D65B0AAD}|Cuahangchay\\Cuahangchay.csproj|d:\\test\\chayrestaurant-main\\chayrestaurant-main\\cuahangchay\\cuahangchay\\views\\home\\index1.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AF6E839D-B7D1-4B8A-837E-26A9D65B0AAD}|Cuahangchay\\Cuahangchay.csproj|solutionrelative:cuahangchay\\views\\home\\index1.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AF6E839D-B7D1-4B8A-837E-26A9D65B0AAD}|Cuahangchay\\Cuahangchay.csproj|d:\\test\\chayrestaurant-main\\chayrestaurant-main\\cuahangchay\\cuahangchay\\models\\sessionextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AF6E839D-B7D1-4B8A-837E-26A9D65B0AAD}|Cuahangchay\\Cuahangchay.csproj|solutionrelative:cuahangchay\\models\\sessionextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AF6E839D-B7D1-4B8A-837E-26A9D65B0AAD}|Cuahangchay\\Cuahangchay.csproj|d:\\test\\chayrestaurant-main\\chayrestaurant-main\\cuahangchay\\cuahangchay\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AF6E839D-B7D1-4B8A-837E-26A9D65B0AAD}|Cuahangchay\\Cuahangchay.csproj|solutionrelative:cuahangchay\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AF6E839D-B7D1-4B8A-837E-26A9D65B0AAD}|Cuahangchay\\Cuahangchay.csproj|d:\\test\\chayrestaurant-main\\chayrestaurant-main\\cuahangchay\\cuahangchay\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AF6E839D-B7D1-4B8A-837E-26A9D65B0AAD}|Cuahangchay\\Cuahangchay.csproj|solutionrelative:cuahangchay\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AF6E839D-B7D1-4B8A-837E-26A9D65B0AAD}|Cuahangchay\\Cuahangchay.csproj|d:\\test\\chayrestaurant-main\\chayrestaurant-main\\cuahangchay\\cuahangchay\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{AF6E839D-B7D1-4B8A-837E-26A9D65B0AAD}|Cuahangchay\\Cuahangchay.csproj|solutionrelative:cuahangchay\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Program Files\\dotnet\\sdk\\9.0.300\\Sdks\\Microsoft.NET.Sdk.StaticWebAssets\\targets\\Microsoft.NET.Sdk.StaticWebAssets.targets||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AF6E839D-B7D1-4B8A-837E-26A9D65B0AAD}|Cuahangchay\\Cuahangchay.csproj|d:\\test\\chayrestaurant-main\\chayrestaurant-main\\cuahangchay\\cuahangchay\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AF6E839D-B7D1-4B8A-837E-26A9D65B0AAD}|Cuahangchay\\Cuahangchay.csproj|solutionrelative:cuahangchay\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AF6E839D-B7D1-4B8A-837E-26A9D65B0AAD}|Cuahangchay\\Cuahangchay.csproj|d:\\test\\chayrestaurant-main\\chayrestaurant-main\\cuahangchay\\cuahangchay\\views\\taikhoan\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AF6E839D-B7D1-4B8A-837E-26A9D65B0AAD}|Cuahangchay\\Cuahangchay.csproj|solutionrelative:cuahangchay\\views\\taikhoan\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AF6E839D-B7D1-4B8A-837E-26A9D65B0AAD}|Cuahangchay\\Cuahangchay.csproj|d:\\test\\chayrestaurant-main\\chayrestaurant-main\\cuahangchay\\cuahangchay\\views\\khachhangs\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AF6E839D-B7D1-4B8A-837E-26A9D65B0AAD}|Cuahangchay\\Cuahangchay.csproj|solutionrelative:cuahangchay\\views\\khachhangs\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AF6E839D-B7D1-4B8A-837E-26A9D65B0AAD}|Cuahangchay\\Cuahangchay.csproj|d:\\test\\chayrestaurant-main\\chayrestaurant-main\\cuahangchay\\cuahangchay\\views\\home\\success.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AF6E839D-B7D1-4B8A-837E-26A9D65B0AAD}|Cuahangchay\\Cuahangchay.csproj|solutionrelative:cuahangchay\\views\\home\\success.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AF6E839D-B7D1-4B8A-837E-26A9D65B0AAD}|Cuahangchay\\Cuahangchay.csproj|d:\\test\\chayrestaurant-main\\chayrestaurant-main\\cuahangchay\\cuahangchay\\views\\home\\quanlykho.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AF6E839D-B7D1-4B8A-837E-26A9D65B0AAD}|Cuahangchay\\Cuahangchay.csproj|solutionrelative:cuahangchay\\views\\home\\quanlykho.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AF6E839D-B7D1-4B8A-837E-26A9D65B0AAD}|Cuahangchay\\Cuahangchay.csproj|d:\\test\\chayrestaurant-main\\chayrestaurant-main\\cuahangchay\\cuahangchay\\views\\home\\_menupartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AF6E839D-B7D1-4B8A-837E-26A9D65B0AAD}|Cuahangchay\\Cuahangchay.csproj|solutionrelative:cuahangchay\\views\\home\\_menupartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AF6E839D-B7D1-4B8A-837E-26A9D65B0AAD}|Cuahangchay\\Cuahangchay.csproj|d:\\test\\chayrestaurant-main\\chayrestaurant-main\\cuahangchay\\cuahangchay\\viewmodel\\loginviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AF6E839D-B7D1-4B8A-837E-26A9D65B0AAD}|Cuahangchay\\Cuahangchay.csproj|solutionrelative:cuahangchay\\viewmodel\\loginviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AF6E839D-B7D1-4B8A-837E-26A9D65B0AAD}|Cuahangchay\\Cuahangchay.csproj|d:\\test\\chayrestaurant-main\\chayrestaurant-main\\cuahangchay\\cuahangchay\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AF6E839D-B7D1-4B8A-837E-26A9D65B0AAD}|Cuahangchay\\Cuahangchay.csproj|solutionrelative:cuahangchay\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AF6E839D-B7D1-4B8A-837E-26A9D65B0AAD}|Cuahangchay\\Cuahangchay.csproj|d:\\test\\chayrestaurant-main\\chayrestaurant-main\\cuahangchay\\cuahangchay\\controllers\\nhanviencontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AF6E839D-B7D1-4B8A-837E-26A9D65B0AAD}|Cuahangchay\\Cuahangchay.csproj|solutionrelative:cuahangchay\\controllers\\nhanviencontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AF6E839D-B7D1-4B8A-837E-26A9D65B0AAD}|Cuahangchay\\Cuahangchay.csproj|d:\\test\\chayrestaurant-main\\chayrestaurant-main\\cuahangchay\\cuahangchay\\views\\monchays\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AF6E839D-B7D1-4B8A-837E-26A9D65B0AAD}|Cuahangchay\\Cuahangchay.csproj|solutionrelative:cuahangchay\\views\\monchays\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AF6E839D-B7D1-4B8A-837E-26A9D65B0AAD}|Cuahangchay\\Cuahangchay.csproj|d:\\test\\chayrestaurant-main\\chayrestaurant-main\\cuahangchay\\cuahangchay\\views\\monchays\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AF6E839D-B7D1-4B8A-837E-26A9D65B0AAD}|Cuahangchay\\Cuahangchay.csproj|solutionrelative:cuahangchay\\views\\monchays\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AF6E839D-B7D1-4B8A-837E-26A9D65B0AAD}|Cuahangchay\\Cuahangchay.csproj|d:\\test\\chayrestaurant-main\\chayrestaurant-main\\cuahangchay\\cuahangchay\\views\\nhanvien\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AF6E839D-B7D1-4B8A-837E-26A9D65B0AAD}|Cuahangchay\\Cuahangchay.csproj|solutionrelative:cuahangchay\\views\\nhanvien\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AF6E839D-B7D1-4B8A-837E-26A9D65B0AAD}|Cuahangchay\\Cuahangchay.csproj|d:\\test\\chayrestaurant-main\\chayrestaurant-main\\cuahangchay\\cuahangchay\\views\\nhanvien\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AF6E839D-B7D1-4B8A-837E-26A9D65B0AAD}|Cuahangchay\\Cuahangchay.csproj|solutionrelative:cuahangchay\\views\\nhanvien\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AF6E839D-B7D1-4B8A-837E-26A9D65B0AAD}|Cuahangchay\\Cuahangchay.csproj|d:\\test\\chayrestaurant-main\\chayrestaurant-main\\cuahangchay\\cuahangchay\\views\\nhanvien\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AF6E839D-B7D1-4B8A-837E-26A9D65B0AAD}|Cuahangchay\\Cuahangchay.csproj|solutionrelative:cuahangchay\\views\\nhanvien\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AF6E839D-B7D1-4B8A-837E-26A9D65B0AAD}|Cuahangchay\\Cuahangchay.csproj|d:\\test\\chayrestaurant-main\\chayrestaurant-main\\cuahangchay\\cuahangchay\\migrations\\20250813070044_removebantable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AF6E839D-B7D1-4B8A-837E-26A9D65B0AAD}|Cuahangchay\\Cuahangchay.csproj|solutionrelative:cuahangchay\\migrations\\20250813070044_removebantable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AF6E839D-B7D1-4B8A-837E-26A9D65B0AAD}|Cuahangchay\\Cuahangchay.csproj|d:\\test\\chayrestaurant-main\\chayrestaurant-main\\cuahangchay\\cuahangchay\\migrations\\applicationdbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AF6E839D-B7D1-4B8A-837E-26A9D65B0AAD}|Cuahangchay\\Cuahangchay.csproj|solutionrelative:cuahangchay\\migrations\\applicationdbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AF6E839D-B7D1-4B8A-837E-26A9D65B0AAD}|Cuahangchay\\Cuahangchay.csproj|d:\\test\\chayrestaurant-main\\chayrestaurant-main\\cuahangchay\\cuahangchay\\migrations\\20250813060121_updatesobantostring.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AF6E839D-B7D1-4B8A-837E-26A9D65B0AAD}|Cuahangchay\\Cuahangchay.csproj|solutionrelative:cuahangchay\\migrations\\20250813060121_updatesobantostring.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AF6E839D-B7D1-4B8A-837E-26A9D65B0AAD}|Cuahangchay\\Cuahangchay.csproj|d:\\test\\chayrestaurant-main\\chayrestaurant-main\\cuahangchay\\cuahangchay\\models\\monchayviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AF6E839D-B7D1-4B8A-837E-26A9D65B0AAD}|Cuahangchay\\Cuahangchay.csproj|solutionrelative:cuahangchay\\models\\monchayviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AF6E839D-B7D1-4B8A-837E-26A9D65B0AAD}|Cuahangchay\\Cuahangchay.csproj|d:\\test\\chayrestaurant-main\\chayrestaurant-main\\cuahangchay\\cuahangchay\\models\\khachhang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AF6E839D-B7D1-4B8A-837E-26A9D65B0AAD}|Cuahangchay\\Cuahangchay.csproj|solutionrelative:cuahangchay\\models\\khachhang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AF6E839D-B7D1-4B8A-837E-26A9D65B0AAD}|Cuahangchay\\Cuahangchay.csproj|d:\\test\\chayrestaurant-main\\chayrestaurant-main\\cuahangchay\\cuahangchay\\views\\monchays\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AF6E839D-B7D1-4B8A-837E-26A9D65B0AAD}|Cuahangchay\\Cuahangchay.csproj|solutionrelative:cuahangchay\\views\\monchays\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AF6E839D-B7D1-4B8A-837E-26A9D65B0AAD}|Cuahangchay\\Cuahangchay.csproj|d:\\test\\chayrestaurant-main\\chayrestaurant-main\\cuahangchay\\cuahangchay\\views\\home\\quanlyhoadon.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AF6E839D-B7D1-4B8A-837E-26A9D65B0AAD}|Cuahangchay\\Cuahangchay.csproj|solutionrelative:cuahangchay\\views\\home\\quanlyhoadon.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AF6E839D-B7D1-4B8A-837E-26A9D65B0AAD}|Cuahangchay\\Cuahangchay.csproj|d:\\test\\chayrestaurant-main\\chayrestaurant-main\\cuahangchay\\cuahangchay\\views\\khachhangs\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AF6E839D-B7D1-4B8A-837E-26A9D65B0AAD}|Cuahangchay\\Cuahangchay.csproj|solutionrelative:cuahangchay\\views\\khachhangs\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AF6E839D-B7D1-4B8A-837E-26A9D65B0AAD}|Cuahangchay\\Cuahangchay.csproj|d:\\test\\chayrestaurant-main\\chayrestaurant-main\\cuahangchay\\cuahangchay\\views\\khachhangs\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AF6E839D-B7D1-4B8A-837E-26A9D65B0AAD}|Cuahangchay\\Cuahangchay.csproj|solutionrelative:cuahangchay\\views\\khachhangs\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AF6E839D-B7D1-4B8A-837E-26A9D65B0AAD}|Cuahangchay\\Cuahangchay.csproj|d:\\test\\chayrestaurant-main\\chayrestaurant-main\\cuahangchay\\cuahangchay\\views\\khachhangs\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AF6E839D-B7D1-4B8A-837E-26A9D65B0AAD}|Cuahangchay\\Cuahangchay.csproj|solutionrelative:cuahangchay\\views\\khachhangs\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AF6E839D-B7D1-4B8A-837E-26A9D65B0AAD}|Cuahangchay\\Cuahangchay.csproj|d:\\test\\chayrestaurant-main\\chayrestaurant-main\\cuahangchay\\cuahangchay\\views\\khachhangs\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AF6E839D-B7D1-4B8A-837E-26A9D65B0AAD}|Cuahangchay\\Cuahangchay.csproj|solutionrelative:cuahangchay\\views\\khachhangs\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AF6E839D-B7D1-4B8A-837E-26A9D65B0AAD}|Cuahangchay\\Cuahangchay.csproj|d:\\test\\chayrestaurant-main\\chayrestaurant-main\\cuahangchay\\cuahangchay\\migrations\\20250818043542_init.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AF6E839D-B7D1-4B8A-837E-26A9D65B0AAD}|Cuahangchay\\Cuahangchay.csproj|solutionrelative:cuahangchay\\migrations\\20250818043542_init.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{74946827-37a0-11d2-a273-00c04f8ef4ff}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{269a02dc-6af8-11d3-bdc4-00c04f688e50}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\test\\ChayRestaurant-main\\ChayRestaurant-main\\Cuahangchay\\Cuahangchay\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "Cuahangchay\\Views\\Home\\Index.cshtml",
+              "ToolTip": "D:\\test\\ChayRestaurant-main\\ChayRestaurant-main\\Cuahangchay\\Cuahangchay\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "Cuahangchay\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-18T05:43:14.961Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "_AdminLayout.cshtml",
+              "DocumentMoniker": "D:\\test\\ChayRestaurant-main\\ChayRestaurant-main\\Cuahangchay\\Cuahangchay\\Views\\Shared\\_AdminLayout.cshtml",
+              "RelativeDocumentMoniker": "Cuahangchay\\Views\\Shared\\_AdminLayout.cshtml",
+              "ToolTip": "D:\\test\\ChayRestaurant-main\\ChayRestaurant-main\\Cuahangchay\\Cuahangchay\\Views\\Shared\\_AdminLayout.cshtml",
+              "RelativeToolTip": "Cuahangchay\\Views\\Shared\\_AdminLayout.cshtml",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAACUAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-18T05:42:37.418Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "_LoginPartial.cshtml",
+              "DocumentMoniker": "D:\\test\\ChayRestaurant-main\\ChayRestaurant-main\\Cuahangchay\\Cuahangchay\\Views\\Shared\\_LoginPartial.cshtml",
+              "RelativeDocumentMoniker": "Cuahangchay\\Views\\Shared\\_LoginPartial.cshtml",
+              "ToolTip": "D:\\test\\ChayRestaurant-main\\ChayRestaurant-main\\Cuahangchay\\Cuahangchay\\Views\\Shared\\_LoginPartial.cshtml",
+              "RelativeToolTip": "Cuahangchay\\Views\\Shared\\_LoginPartial.cshtml",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-18T05:42:24.434Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "About.cshtml",
+              "DocumentMoniker": "D:\\test\\ChayRestaurant-main\\ChayRestaurant-main\\Cuahangchay\\Cuahangchay\\Views\\Home\\About.cshtml",
+              "RelativeDocumentMoniker": "Cuahangchay\\Views\\Home\\About.cshtml",
+              "ToolTip": "D:\\test\\ChayRestaurant-main\\ChayRestaurant-main\\Cuahangchay\\Cuahangchay\\Views\\Home\\About.cshtml",
+              "RelativeToolTip": "Cuahangchay\\Views\\Home\\About.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAABdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-18T05:22:48.443Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "About1.cshtml",
+              "DocumentMoniker": "D:\\test\\ChayRestaurant-main\\ChayRestaurant-main\\Cuahangchay\\Cuahangchay\\Views\\Home\\About1.cshtml",
+              "RelativeDocumentMoniker": "Cuahangchay\\Views\\Home\\About1.cshtml",
+              "ToolTip": "D:\\test\\ChayRestaurant-main\\ChayRestaurant-main\\Cuahangchay\\Cuahangchay\\Views\\Home\\About1.cshtml",
+              "RelativeToolTip": "Cuahangchay\\Views\\Home\\About1.cshtml",
+              "ViewState": "AgIAABsAAAAAAAAAAAAAAB0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-14T07:25:41.56Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AccessDenied.cshtml",
+              "DocumentMoniker": "D:\\test\\ChayRestaurant-main\\ChayRestaurant-main\\Cuahangchay\\Cuahangchay\\Views\\Home\\AccessDenied.cshtml",
+              "RelativeDocumentMoniker": "Cuahangchay\\Views\\Home\\AccessDenied.cshtml",
+              "ToolTip": "D:\\test\\ChayRestaurant-main\\ChayRestaurant-main\\Cuahangchay\\Cuahangchay\\Views\\Home\\AccessDenied.cshtml",
+              "RelativeToolTip": "Cuahangchay\\Views\\Home\\AccessDenied.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-18T05:24:53.727Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Contact1.cshtml",
+              "DocumentMoniker": "D:\\test\\ChayRestaurant-main\\ChayRestaurant-main\\Cuahangchay\\Cuahangchay\\Views\\Home\\Contact1.cshtml",
+              "RelativeDocumentMoniker": "Cuahangchay\\Views\\Home\\Contact1.cshtml",
+              "ToolTip": "D:\\test\\ChayRestaurant-main\\ChayRestaurant-main\\Cuahangchay\\Cuahangchay\\Views\\Home\\Contact1.cshtml",
+              "RelativeToolTip": "Cuahangchay\\Views\\Home\\Contact1.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAF4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-14T07:23:57.679Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Contact.cshtml",
+              "DocumentMoniker": "D:\\test\\ChayRestaurant-main\\ChayRestaurant-main\\Cuahangchay\\Cuahangchay\\Views\\Home\\Contact.cshtml",
+              "RelativeDocumentMoniker": "Cuahangchay\\Views\\Home\\Contact.cshtml",
+              "ToolTip": "D:\\test\\ChayRestaurant-main\\ChayRestaurant-main\\Cuahangchay\\Cuahangchay\\Views\\Home\\Contact.cshtml",
+              "RelativeToolTip": "Cuahangchay\\Views\\Home\\Contact.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-14T07:15:41.557Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Error.cshtml",
+              "DocumentMoniker": "D:\\test\\ChayRestaurant-main\\ChayRestaurant-main\\Cuahangchay\\Cuahangchay\\Views\\Shared\\Error.cshtml",
+              "RelativeDocumentMoniker": "Cuahangchay\\Views\\Shared\\Error.cshtml",
+              "ToolTip": "D:\\test\\ChayRestaurant-main\\ChayRestaurant-main\\Cuahangchay\\Cuahangchay\\Views\\Shared\\Error.cshtml",
+              "RelativeToolTip": "Cuahangchay\\Views\\Shared\\Error.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-18T05:40:42.454Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "layoutnew.cshtml",
+              "DocumentMoniker": "D:\\test\\ChayRestaurant-main\\ChayRestaurant-main\\Cuahangchay\\Cuahangchay\\Views\\Shared\\layoutnew.cshtml",
+              "RelativeDocumentMoniker": "Cuahangchay\\Views\\Shared\\layoutnew.cshtml",
+              "ToolTip": "D:\\test\\ChayRestaurant-main\\ChayRestaurant-main\\Cuahangchay\\Cuahangchay\\Views\\Shared\\layoutnew.cshtml",
+              "RelativeToolTip": "Cuahangchay\\Views\\Shared\\layoutnew.cshtml",
+              "ViewState": "AgIAACoAAAAAAAAAAAAAAD0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-18T05:41:59.715Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "UpdateKhachHang.cshtml",
+              "DocumentMoniker": "D:\\test\\ChayRestaurant-main\\ChayRestaurant-main\\Cuahangchay\\Cuahangchay\\Views\\Home\\UpdateKhachHang.cshtml",
+              "RelativeDocumentMoniker": "Cuahangchay\\Views\\Home\\UpdateKhachHang.cshtml",
+              "ToolTip": "D:\\test\\ChayRestaurant-main\\ChayRestaurant-main\\Cuahangchay\\Cuahangchay\\Views\\Home\\UpdateKhachHang.cshtml",
+              "RelativeToolTip": "Cuahangchay\\Views\\Home\\UpdateKhachHang.cshtml",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAIwB0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-13T16:11:42.073Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "RemoveFromCart.cshtml",
+              "DocumentMoniker": "D:\\test\\ChayRestaurant-main\\ChayRestaurant-main\\Cuahangchay\\Cuahangchay\\Views\\Home\\RemoveFromCart.cshtml",
+              "RelativeDocumentMoniker": "Cuahangchay\\Views\\Home\\RemoveFromCart.cshtml",
+              "ToolTip": "D:\\test\\ChayRestaurant-main\\ChayRestaurant-main\\Cuahangchay\\Cuahangchay\\Views\\Home\\RemoveFromCart.cshtml",
+              "RelativeToolTip": "Cuahangchay\\Views\\Home\\RemoveFromCart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-18T04:33:50.354Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "_LayoutLogin.cshtml",
+              "DocumentMoniker": "D:\\test\\ChayRestaurant-main\\ChayRestaurant-main\\Cuahangchay\\Cuahangchay\\Views\\Shared\\_LayoutLogin.cshtml",
+              "RelativeDocumentMoniker": "Cuahangchay\\Views\\Shared\\_LayoutLogin.cshtml",
+              "ToolTip": "D:\\test\\ChayRestaurant-main\\ChayRestaurant-main\\Cuahangchay\\Cuahangchay\\Views\\Shared\\_LayoutLogin.cshtml",
+              "RelativeToolTip": "Cuahangchay\\Views\\Shared\\_LayoutLogin.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC0AAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-18T04:34:32.639Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "_Layoutold.cshtml",
+              "DocumentMoniker": "D:\\test\\ChayRestaurant-main\\ChayRestaurant-main\\Cuahangchay\\Cuahangchay\\Views\\Shared\\_Layoutold.cshtml",
+              "RelativeDocumentMoniker": "Cuahangchay\\Views\\Shared\\_Layoutold.cshtml",
+              "ToolTip": "D:\\test\\ChayRestaurant-main\\ChayRestaurant-main\\Cuahangchay\\Cuahangchay\\Views\\Shared\\_Layoutold.cshtml",
+              "RelativeToolTip": "Cuahangchay\\Views\\Shared\\_Layoutold.cshtml",
+              "ViewState": "AgIAACcAAAAAAAAAAAAAAC0AAABLAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-18T04:34:31.308Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "QuanLyTaiKhoan.cshtml",
+              "DocumentMoniker": "D:\\test\\ChayRestaurant-main\\ChayRestaurant-main\\Cuahangchay\\Cuahangchay\\Views\\Home\\QuanLyTaiKhoan.cshtml",
+              "RelativeDocumentMoniker": "Cuahangchay\\Views\\Home\\QuanLyTaiKhoan.cshtml",
+              "ToolTip": "D:\\test\\ChayRestaurant-main\\ChayRestaurant-main\\Cuahangchay\\Cuahangchay\\Views\\Home\\QuanLyTaiKhoan.cshtml",
+              "RelativeToolTip": "Cuahangchay\\Views\\Home\\QuanLyTaiKhoan.cshtml",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAABMAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-13T16:13:40.391Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Menu.cshtml",
+              "DocumentMoniker": "D:\\test\\ChayRestaurant-main\\ChayRestaurant-main\\Cuahangchay\\Cuahangchay\\Views\\Home\\Menu.cshtml",
+              "RelativeDocumentMoniker": "Cuahangchay\\Views\\Home\\Menu.cshtml",
+              "ToolTip": "D:\\test\\ChayRestaurant-main\\ChayRestaurant-main\\Cuahangchay\\Cuahangchay\\Views\\Home\\Menu.cshtml",
+              "RelativeToolTip": "Cuahangchay\\Views\\Home\\Menu.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-18T05:25:19.743Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "D:\\test\\ChayRestaurant-main\\ChayRestaurant-main\\Cuahangchay\\Cuahangchay\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "Cuahangchay\\Views\\_ViewImports.cshtml",
+              "ToolTip": "D:\\test\\ChayRestaurant-main\\ChayRestaurant-main\\Cuahangchay\\Cuahangchay\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "Cuahangchay\\Views\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-15T14:07:21.999Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Monchay.cshtml",
+              "DocumentMoniker": "D:\\test\\ChayRestaurant-main\\ChayRestaurant-main\\Cuahangchay\\Cuahangchay\\Views\\Home\\Monchay.cshtml",
+              "RelativeDocumentMoniker": "Cuahangchay\\Views\\Home\\Monchay.cshtml",
+              "ToolTip": "D:\\test\\ChayRestaurant-main\\ChayRestaurant-main\\Cuahangchay\\Cuahangchay\\Views\\Home\\Monchay.cshtml",
+              "RelativeToolTip": "Cuahangchay\\Views\\Home\\Monchay.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-18T05:25:18.681Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "D:\\test\\ChayRestaurant-main\\ChayRestaurant-main\\Cuahangchay\\Cuahangchay\\Views\\TaiKhoan\\Create.cshtml",
+              "RelativeDocumentMoniker": "Cuahangchay\\Views\\TaiKhoan\\Create.cshtml",
+              "ToolTip": "D:\\test\\ChayRestaurant-main\\ChayRestaurant-main\\Cuahangchay\\Cuahangchay\\Views\\TaiKhoan\\Create.cshtml",
+              "RelativeToolTip": "Cuahangchay\\Views\\TaiKhoan\\Create.cshtml",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAAB4AAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-15T14:02:56.496Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "QuanLyNhanVien.cshtml",
+              "DocumentMoniker": "D:\\test\\ChayRestaurant-main\\ChayRestaurant-main\\Cuahangchay\\Cuahangchay\\Views\\Home\\QuanLyNhanVien.cshtml",
+              "RelativeDocumentMoniker": "Cuahangchay\\Views\\Home\\QuanLyNhanVien.cshtml",
+              "ToolTip": "D:\\test\\ChayRestaurant-main\\ChayRestaurant-main\\Cuahangchay\\Cuahangchay\\Views\\Home\\QuanLyNhanVien.cshtml",
+              "RelativeToolTip": "Cuahangchay\\Views\\Home\\QuanLyNhanVien.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-13T16:13:28.771Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "QuanLyMonChay.cshtml",
+              "DocumentMoniker": "D:\\test\\ChayRestaurant-main\\ChayRestaurant-main\\Cuahangchay\\Cuahangchay\\Views\\Home\\QuanLyMonChay.cshtml",
+              "RelativeDocumentMoniker": "Cuahangchay\\Views\\Home\\QuanLyMonChay.cshtml",
+              "ToolTip": "D:\\test\\ChayRestaurant-main\\ChayRestaurant-main\\Cuahangchay\\Cuahangchay\\Views\\Home\\QuanLyMonChay.cshtml",
+              "RelativeToolTip": "Cuahangchay\\Views\\Home\\QuanLyMonChay.cshtml",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAsAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-13T16:13:19.387Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "QuanLyKhachHang.cshtml",
+              "DocumentMoniker": "D:\\test\\ChayRestaurant-main\\ChayRestaurant-main\\Cuahangchay\\Cuahangchay\\Views\\Home\\QuanLyKhachHang.cshtml",
+              "RelativeDocumentMoniker": "Cuahangchay\\Views\\Home\\QuanLyKhachHang.cshtml",
+              "ToolTip": "D:\\test\\ChayRestaurant-main\\ChayRestaurant-main\\Cuahangchay\\Cuahangchay\\Views\\Home\\QuanLyKhachHang.cshtml",
+              "RelativeToolTip": "Cuahangchay\\Views\\Home\\QuanLyKhachHang.cshtml",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAIwAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-13T16:10:04.028Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Index1.cshtml",
+              "DocumentMoniker": "D:\\test\\ChayRestaurant-main\\ChayRestaurant-main\\Cuahangchay\\Cuahangchay\\Views\\Home\\Index1.cshtml",
+              "RelativeDocumentMoniker": "Cuahangchay\\Views\\Home\\Index1.cshtml",
+              "ToolTip": "D:\\test\\ChayRestaurant-main\\ChayRestaurant-main\\Cuahangchay\\Cuahangchay\\Views\\Home\\Index1.cshtml",
+              "RelativeToolTip": "Cuahangchay\\Views\\Home\\Index1.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-18T05:24:59.192Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\test\\ChayRestaurant-main\\ChayRestaurant-main\\Cuahangchay\\Cuahangchay\\Program.cs",
+              "RelativeDocumentMoniker": "Cuahangchay\\Program.cs",
+              "ToolTip": "D:\\test\\ChayRestaurant-main\\ChayRestaurant-main\\Cuahangchay\\Cuahangchay\\Program.cs",
+              "RelativeToolTip": "Cuahangchay\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-15T14:31:43.183Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\test\\ChayRestaurant-main\\ChayRestaurant-main\\Cuahangchay\\Cuahangchay\\appsettings.json",
+              "RelativeDocumentMoniker": "Cuahangchay\\appsettings.json",
+              "ToolTip": "D:\\test\\ChayRestaurant-main\\ChayRestaurant-main\\Cuahangchay\\Cuahangchay\\appsettings.json",
+              "RelativeToolTip": "Cuahangchay\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-14T16:45:33.347Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "D:\\test\\ChayRestaurant-main\\ChayRestaurant-main\\Cuahangchay\\Cuahangchay\\Views\\Home\\Login.cshtml",
+              "RelativeDocumentMoniker": "Cuahangchay\\Views\\Home\\Login.cshtml",
+              "ToolTip": "D:\\test\\ChayRestaurant-main\\ChayRestaurant-main\\Cuahangchay\\Cuahangchay\\Views\\Home\\Login.cshtml",
+              "RelativeToolTip": "Cuahangchay\\Views\\Home\\Login.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-14T06:27:55.389Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "D:\\test\\ChayRestaurant-main\\ChayRestaurant-main\\Cuahangchay\\Cuahangchay\\Views\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "Cuahangchay\\Views\\_ViewStart.cshtml",
+              "ToolTip": "D:\\test\\ChayRestaurant-main\\ChayRestaurant-main\\Cuahangchay\\Cuahangchay\\Views\\_ViewStart.cshtml",
+              "RelativeToolTip": "Cuahangchay\\Views\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-15T14:07:23.551Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "SessionExtensions.cs",
+              "DocumentMoniker": "D:\\test\\ChayRestaurant-main\\ChayRestaurant-main\\Cuahangchay\\Cuahangchay\\Models\\SessionExtensions.cs",
+              "RelativeDocumentMoniker": "Cuahangchay\\Models\\SessionExtensions.cs",
+              "ToolTip": "D:\\test\\ChayRestaurant-main\\ChayRestaurant-main\\Cuahangchay\\Cuahangchay\\Models\\SessionExtensions.cs",
+              "RelativeToolTip": "Cuahangchay\\Models\\SessionExtensions.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-18T04:33:11.396Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "D:\\test\\ChayRestaurant-main\\ChayRestaurant-main\\Cuahangchay\\Cuahangchay\\Views\\KhachHangs\\Create.cshtml",
+              "RelativeDocumentMoniker": "Cuahangchay\\Views\\KhachHangs\\Create.cshtml",
+              "ToolTip": "D:\\test\\ChayRestaurant-main\\ChayRestaurant-main\\Cuahangchay\\Cuahangchay\\Views\\KhachHangs\\Create.cshtml",
+              "RelativeToolTip": "Cuahangchay\\Views\\KhachHangs\\Create.cshtml",
+              "ViewState": "AgIAABQAAAAAAAAAAAAIwBwAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-13T16:11:32.34Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "Microsoft.NET.Sdk.StaticWebAssets.targets",
+              "DocumentMoniker": "C:\\Program Files\\dotnet\\sdk\\9.0.300\\Sdks\\Microsoft.NET.Sdk.StaticWebAssets\\targets\\Microsoft.NET.Sdk.StaticWebAssets.targets",
+              "ToolTip": "C:\\Program Files\\dotnet\\sdk\\9.0.300\\Sdks\\Microsoft.NET.Sdk.StaticWebAssets\\targets\\Microsoft.NET.Sdk.StaticWebAssets.targets",
+              "ViewState": "AgIAAE8CAAAAAAAAAAAvwGYCAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003801|",
+              "WhenOpened": "2025-08-18T04:37:47.085Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "D:\\test\\ChayRestaurant-main\\ChayRestaurant-main\\Cuahangchay\\Cuahangchay\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "Cuahangchay\\Controllers\\HomeController.cs",
+              "ToolTip": "D:\\test\\ChayRestaurant-main\\ChayRestaurant-main\\Cuahangchay\\Cuahangchay\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "Cuahangchay\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAHwBAAAAAAAAAAAUwG0BAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-13T16:18:41.467Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "20250818043542_Init.cs",
+              "DocumentMoniker": "D:\\test\\ChayRestaurant-main\\ChayRestaurant-main\\Cuahangchay\\Cuahangchay\\Migrations\\20250818043542_Init.cs",
+              "RelativeDocumentMoniker": "Cuahangchay\\Migrations\\20250818043542_Init.cs",
+              "ToolTip": "D:\\test\\ChayRestaurant-main\\ChayRestaurant-main\\Cuahangchay\\Cuahangchay\\Migrations\\20250818043542_Init.cs",
+              "RelativeToolTip": "Cuahangchay\\Migrations\\20250818043542_Init.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-18T04:35:42.486Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "Success.cshtml",
+              "DocumentMoniker": "D:\\test\\ChayRestaurant-main\\ChayRestaurant-main\\Cuahangchay\\Cuahangchay\\Views\\Home\\Success.cshtml",
+              "RelativeDocumentMoniker": "Cuahangchay\\Views\\Home\\Success.cshtml",
+              "ToolTip": "D:\\test\\ChayRestaurant-main\\ChayRestaurant-main\\Cuahangchay\\Cuahangchay\\Views\\Home\\Success.cshtml",
+              "RelativeToolTip": "Cuahangchay\\Views\\Home\\Success.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-18T04:33:49.094Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\test\\ChayRestaurant-main\\ChayRestaurant-main\\Cuahangchay\\Cuahangchay\\Views\\TaiKhoan\\Index.cshtml",
+              "RelativeDocumentMoniker": "Cuahangchay\\Views\\TaiKhoan\\Index.cshtml",
+              "ToolTip": "D:\\test\\ChayRestaurant-main\\ChayRestaurant-main\\Cuahangchay\\Cuahangchay\\Views\\TaiKhoan\\Index.cshtml",
+              "RelativeToolTip": "Cuahangchay\\Views\\TaiKhoan\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-13T16:15:23.304Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "QuanLyKho.cshtml",
+              "DocumentMoniker": "D:\\test\\ChayRestaurant-main\\ChayRestaurant-main\\Cuahangchay\\Cuahangchay\\Views\\Home\\QuanLyKho.cshtml",
+              "RelativeDocumentMoniker": "Cuahangchay\\Views\\Home\\QuanLyKho.cshtml",
+              "ToolTip": "D:\\test\\ChayRestaurant-main\\ChayRestaurant-main\\Cuahangchay\\Cuahangchay\\Views\\Home\\QuanLyKho.cshtml",
+              "RelativeToolTip": "Cuahangchay\\Views\\Home\\QuanLyKho.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-18T04:33:40.873Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "_MenuPartial.cshtml",
+              "DocumentMoniker": "D:\\test\\ChayRestaurant-main\\ChayRestaurant-main\\Cuahangchay\\Cuahangchay\\Views\\Home\\_MenuPartial.cshtml",
+              "RelativeDocumentMoniker": "Cuahangchay\\Views\\Home\\_MenuPartial.cshtml",
+              "ToolTip": "D:\\test\\ChayRestaurant-main\\ChayRestaurant-main\\Cuahangchay\\Cuahangchay\\Views\\Home\\_MenuPartial.cshtml",
+              "RelativeToolTip": "Cuahangchay\\Views\\Home\\_MenuPartial.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-18T04:33:25.398Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "LoginViewModel.cs",
+              "DocumentMoniker": "D:\\test\\ChayRestaurant-main\\ChayRestaurant-main\\Cuahangchay\\Cuahangchay\\ViewModel\\LoginViewModel.cs",
+              "RelativeDocumentMoniker": "Cuahangchay\\ViewModel\\LoginViewModel.cs",
+              "ToolTip": "D:\\test\\ChayRestaurant-main\\ChayRestaurant-main\\Cuahangchay\\Cuahangchay\\ViewModel\\LoginViewModel.cs",
+              "RelativeToolTip": "Cuahangchay\\ViewModel\\LoginViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-18T04:33:17.528Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "D:\\test\\ChayRestaurant-main\\ChayRestaurant-main\\Cuahangchay\\Cuahangchay\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "Cuahangchay\\Data\\ApplicationDbContext.cs",
+              "ToolTip": "D:\\test\\ChayRestaurant-main\\ChayRestaurant-main\\Cuahangchay\\Cuahangchay\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "Cuahangchay\\Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-18T04:33:06.974Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "D:\\test\\ChayRestaurant-main\\ChayRestaurant-main\\Cuahangchay\\Cuahangchay\\Views\\MonChays\\Delete.cshtml",
+              "RelativeDocumentMoniker": "Cuahangchay\\Views\\MonChays\\Delete.cshtml",
+              "ToolTip": "D:\\test\\ChayRestaurant-main\\ChayRestaurant-main\\Cuahangchay\\Cuahangchay\\Views\\MonChays\\Delete.cshtml",
+              "RelativeToolTip": "Cuahangchay\\Views\\MonChays\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-15T14:03:32.14Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "D:\\test\\ChayRestaurant-main\\ChayRestaurant-main\\Cuahangchay\\Cuahangchay\\Views\\MonChays\\Create.cshtml",
+              "RelativeDocumentMoniker": "Cuahangchay\\Views\\MonChays\\Create.cshtml",
+              "ToolTip": "D:\\test\\ChayRestaurant-main\\ChayRestaurant-main\\Cuahangchay\\Cuahangchay\\Views\\MonChays\\Create.cshtml",
+              "RelativeToolTip": "Cuahangchay\\Views\\MonChays\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-15T14:03:31.663Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "NhanVienController.cs",
+              "DocumentMoniker": "D:\\test\\ChayRestaurant-main\\ChayRestaurant-main\\Cuahangchay\\Cuahangchay\\Controllers\\NhanVienController.cs",
+              "RelativeDocumentMoniker": "Cuahangchay\\Controllers\\NhanVienController.cs",
+              "ToolTip": "D:\\test\\ChayRestaurant-main\\ChayRestaurant-main\\Cuahangchay\\Cuahangchay\\Controllers\\NhanVienController.cs",
+              "RelativeToolTip": "Cuahangchay\\Controllers\\NhanVienController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-14T16:47:21.792Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "D:\\test\\ChayRestaurant-main\\ChayRestaurant-main\\Cuahangchay\\Cuahangchay\\Views\\NhanVien\\Create.cshtml",
+              "RelativeDocumentMoniker": "Cuahangchay\\Views\\NhanVien\\Create.cshtml",
+              "ToolTip": "D:\\test\\ChayRestaurant-main\\ChayRestaurant-main\\Cuahangchay\\Cuahangchay\\Views\\NhanVien\\Create.cshtml",
+              "RelativeToolTip": "Cuahangchay\\Views\\NhanVien\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-15T14:03:27.341Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "D:\\test\\ChayRestaurant-main\\ChayRestaurant-main\\Cuahangchay\\Cuahangchay\\Views\\NhanVien\\Details.cshtml",
+              "RelativeDocumentMoniker": "Cuahangchay\\Views\\NhanVien\\Details.cshtml",
+              "ToolTip": "D:\\test\\ChayRestaurant-main\\ChayRestaurant-main\\Cuahangchay\\Cuahangchay\\Views\\NhanVien\\Details.cshtml",
+              "RelativeToolTip": "Cuahangchay\\Views\\NhanVien\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-15T14:03:25.517Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "D:\\test\\ChayRestaurant-main\\ChayRestaurant-main\\Cuahangchay\\Cuahangchay\\Views\\NhanVien\\Delete.cshtml",
+              "RelativeDocumentMoniker": "Cuahangchay\\Views\\NhanVien\\Delete.cshtml",
+              "ToolTip": "D:\\test\\ChayRestaurant-main\\ChayRestaurant-main\\Cuahangchay\\Cuahangchay\\Views\\NhanVien\\Delete.cshtml",
+              "RelativeToolTip": "Cuahangchay\\Views\\NhanVien\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-15T14:03:24.788Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "ApplicationDbContextModelSnapshot.cs",
+              "DocumentMoniker": "D:\\test\\ChayRestaurant-main\\ChayRestaurant-main\\Cuahangchay\\Cuahangchay\\Migrations\\ApplicationDbContextModelSnapshot.cs",
+              "RelativeDocumentMoniker": "Cuahangchay\\Migrations\\ApplicationDbContextModelSnapshot.cs",
+              "ToolTip": "D:\\test\\ChayRestaurant-main\\ChayRestaurant-main\\Cuahangchay\\Cuahangchay\\Migrations\\ApplicationDbContextModelSnapshot.cs",
+              "RelativeToolTip": "Cuahangchay\\Migrations\\ApplicationDbContextModelSnapshot.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAABDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-14T16:42:05.248Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "20250813060121_UpdateSoBanToString.cs",
+              "DocumentMoniker": "D:\\test\\ChayRestaurant-main\\ChayRestaurant-main\\Cuahangchay\\Cuahangchay\\Migrations\\20250813060121_UpdateSoBanToString.cs",
+              "RelativeDocumentMoniker": "Cuahangchay\\Migrations\\20250813060121_UpdateSoBanToString.cs",
+              "ToolTip": "D:\\test\\ChayRestaurant-main\\ChayRestaurant-main\\Cuahangchay\\Cuahangchay\\Migrations\\20250813060121_UpdateSoBanToString.cs",
+              "RelativeToolTip": "Cuahangchay\\Migrations\\20250813060121_UpdateSoBanToString.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-14T16:42:01.531Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "20250813070044_RemoveBanTable.cs",
+              "DocumentMoniker": "D:\\test\\ChayRestaurant-main\\ChayRestaurant-main\\Cuahangchay\\Cuahangchay\\Migrations\\20250813070044_RemoveBanTable.cs",
+              "RelativeDocumentMoniker": "Cuahangchay\\Migrations\\20250813070044_RemoveBanTable.cs",
+              "ToolTip": "D:\\test\\ChayRestaurant-main\\ChayRestaurant-main\\Cuahangchay\\Cuahangchay\\Migrations\\20250813070044_RemoveBanTable.cs",
+              "RelativeToolTip": "Cuahangchay\\Migrations\\20250813070044_RemoveBanTable.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-14T16:42:04.502Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "MonChayViewModel.cs",
+              "DocumentMoniker": "D:\\test\\ChayRestaurant-main\\ChayRestaurant-main\\Cuahangchay\\Cuahangchay\\Models\\MonChayViewModel.cs",
+              "RelativeDocumentMoniker": "Cuahangchay\\Models\\MonChayViewModel.cs",
+              "ToolTip": "D:\\test\\ChayRestaurant-main\\ChayRestaurant-main\\Cuahangchay\\Cuahangchay\\Models\\MonChayViewModel.cs",
+              "RelativeToolTip": "Cuahangchay\\Models\\MonChayViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-14T16:42:12.219Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "KhachHang.cs",
+              "DocumentMoniker": "D:\\test\\ChayRestaurant-main\\ChayRestaurant-main\\Cuahangchay\\Cuahangchay\\Models\\KhachHang.cs",
+              "RelativeDocumentMoniker": "Cuahangchay\\Models\\KhachHang.cs",
+              "ToolTip": "D:\\test\\ChayRestaurant-main\\ChayRestaurant-main\\Cuahangchay\\Cuahangchay\\Models\\KhachHang.cs",
+              "RelativeToolTip": "Cuahangchay\\Models\\KhachHang.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAABKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-14T06:50:01.935Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "D:\\test\\ChayRestaurant-main\\ChayRestaurant-main\\Cuahangchay\\Cuahangchay\\Views\\MonChays\\Edit.cshtml",
+              "RelativeDocumentMoniker": "Cuahangchay\\Views\\MonChays\\Edit.cshtml",
+              "ToolTip": "D:\\test\\ChayRestaurant-main\\ChayRestaurant-main\\Cuahangchay\\Cuahangchay\\Views\\MonChays\\Edit.cshtml",
+              "RelativeToolTip": "Cuahangchay\\Views\\MonChays\\Edit.cshtml",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAC4AAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-13T16:23:40.919Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "QuanLyHoaDon.cshtml",
+              "DocumentMoniker": "D:\\test\\ChayRestaurant-main\\ChayRestaurant-main\\Cuahangchay\\Cuahangchay\\Views\\Home\\QuanLyHoaDon.cshtml",
+              "RelativeDocumentMoniker": "Cuahangchay\\Views\\Home\\QuanLyHoaDon.cshtml",
+              "ToolTip": "D:\\test\\ChayRestaurant-main\\ChayRestaurant-main\\Cuahangchay\\Cuahangchay\\Views\\Home\\QuanLyHoaDon.cshtml",
+              "RelativeToolTip": "Cuahangchay\\Views\\Home\\QuanLyHoaDon.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-13T16:12:58.996Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "D:\\test\\ChayRestaurant-main\\ChayRestaurant-main\\Cuahangchay\\Cuahangchay\\Views\\KhachHangs\\Delete.cshtml",
+              "RelativeDocumentMoniker": "Cuahangchay\\Views\\KhachHangs\\Delete.cshtml",
+              "ToolTip": "D:\\test\\ChayRestaurant-main\\ChayRestaurant-main\\Cuahangchay\\Cuahangchay\\Views\\KhachHangs\\Delete.cshtml",
+              "RelativeToolTip": "Cuahangchay\\Views\\KhachHangs\\Delete.cshtml",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAIwB4AAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-13T16:11:17.08Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "D:\\test\\ChayRestaurant-main\\ChayRestaurant-main\\Cuahangchay\\Cuahangchay\\Views\\KhachHangs\\Details.cshtml",
+              "RelativeDocumentMoniker": "Cuahangchay\\Views\\KhachHangs\\Details.cshtml",
+              "ToolTip": "D:\\test\\ChayRestaurant-main\\ChayRestaurant-main\\Cuahangchay\\Cuahangchay\\Views\\KhachHangs\\Details.cshtml",
+              "RelativeToolTip": "Cuahangchay\\Views\\KhachHangs\\Details.cshtml",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAIwB4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-13T16:11:02.777Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "D:\\test\\ChayRestaurant-main\\ChayRestaurant-main\\Cuahangchay\\Cuahangchay\\Views\\KhachHangs\\Edit.cshtml",
+              "RelativeDocumentMoniker": "Cuahangchay\\Views\\KhachHangs\\Edit.cshtml",
+              "ToolTip": "D:\\test\\ChayRestaurant-main\\ChayRestaurant-main\\Cuahangchay\\Cuahangchay\\Views\\KhachHangs\\Edit.cshtml",
+              "RelativeToolTip": "Cuahangchay\\Views\\KhachHangs\\Edit.cshtml",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAIwB4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-13T16:10:51.913Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\test\\ChayRestaurant-main\\ChayRestaurant-main\\Cuahangchay\\Cuahangchay\\Views\\KhachHangs\\Index.cshtml",
+              "RelativeDocumentMoniker": "Cuahangchay\\Views\\KhachHangs\\Index.cshtml",
+              "ToolTip": "D:\\test\\ChayRestaurant-main\\ChayRestaurant-main\\Cuahangchay\\Cuahangchay\\Views\\KhachHangs\\Index.cshtml",
+              "RelativeToolTip": "Cuahangchay\\Views\\KhachHangs\\Index.cshtml",
+              "ViewState": "AgIAADAAAAAAAAAAAAAAAC4AAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-13T16:09:37.658Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
